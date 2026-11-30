@@ -294,7 +294,11 @@ class _MapPageState extends State<MapPage> {
                 const SnackBar(content: Text('Kliknieto Wyniki'))
               );
             }, icon: const Icon(Icons.analytics), tooltip: 'Wyniki'),
-            
+            IconButton(
+              icon: const Icon(Icons.file_download),
+              tooltip: 'Eksportuj',
+              onPressed: exportRoutes
+            )
           ]
         )
       ),
